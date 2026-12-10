@@ -62,7 +62,7 @@ jobs:
         if: success()
         continue-on-error: true
         run: |
-          curl -fsS --max-time 30 "https://hotelrw.pythonanywhere.com/api/trigger_backup?token=hotelrw_secure_backup_2026" || true
+          curl -fsS --max-time 30 "https://hotelrw.pythonanywhere.com/api/trigger_backup?token=hotelrw_secure_backup_2026&recipient=hotelrw.hnl@gmail.com" || true
 
       - name: Keep Alive Workflow (Success)
         if: success()
