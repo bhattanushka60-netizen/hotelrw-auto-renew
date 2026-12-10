@@ -346,3 +346,16 @@ Renewal details:
 - PA: SUCCESS
   - Web App: hotelrw.pythonanywhere.com (Wednesday 09 December 2026 → Wednesday 09 December 2026)
 ========================================
+========================================
+Workflow Run: 2026-12-10 12:19:57 UTC
+Status: SUCCESS
+Trigger: workflow_dispatch
+Repository: bhattanushka60-netizen/hotelrw-auto-renew
+Branch: master
+Run ID: 48544411525
+Configured accounts:
+- PA: hotelrw
+Renewal details:
+- PA: SUCCESS
+  - Web App: hotelrw.pythonanywhere.com (Sunday 10 January 2027 → Sunday 10 January 2027)
+========================================
